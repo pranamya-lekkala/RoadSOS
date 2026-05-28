@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Health Card</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Health Card</h2>
+
+    <input id="name" placeholder="Name">
+    <input id="age" placeholder="Age">
+    <input id="blood" placeholder="Blood Group">
+    <input id="condition" placeholder="Condition (e.g. Diabetic)">
+    <input id="allergy" placeholder="Allergy">
+    <input id="notes" placeholder="Emergency Instructions">
+
+    <button class="save-btn" onclick="saveHealth()">Save</button>
+
+    <div id="display"></div>
+
+    <button onclick="goTo('index.html')">⬅ Back</button>
+
+</div>
+
+<script src="health.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>

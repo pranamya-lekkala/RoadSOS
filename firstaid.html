@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>First Aid Guide</h2>
+
+    <button onclick="showAid('bleeding')">🩸 Bleeding</button>
+    <button onclick="showAid('burn')">🔥 Burns</button>
+    <button onclick="showAid('cpr')">❤️ CPR</button>
+
+    <div id="aidContent"></div>
+
+    <button onclick="goTo('index.html')">⬅ Back</button>
+
+</div>
+
+<script>
+function showAid(type) {
+    let content = "";
+
+    if (type === "bleeding") {
+        content = "Apply pressure to the wound. Elevate if possible.";
+    }
+    if (type === "burn") {
+        content = "Cool under running water. Do not apply ice.";
+    }
+    if (type === "cpr") {
+        content = "Push hard and fast in the center of chest.";
+    }
+
+    document.getElementById("aidContent").innerText = content;
+}
+</script>
+<script src="main.js"></script>
+
+</body>
+</html>

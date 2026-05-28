@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emergency Assist</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1 class="title">Emergency Assist</h1>
+
+    <button class="help-btn" onclick="startEmergency()">
+        🚨 HELP
+    </button>
+    <div class="actions">
+        <button onclick="goTo('health.html')">🩺 Health Card</button>
+        <button onclick="goTo('settings.html')">⚙️ Settings</button>
+        <button onclick="goTo('helper.html')">🤝 Become a Helper</button>
+        <button onclick="goTo('firstaid.html')">⛑ First Aid</button>
+    </div>
+    <div id="countdownOverlay" class="overlay hidden">
+    <div class="countdown-box">
+        <h2>Emergency Triggered</h2>
+        <div id="countNumber">5</div>
+        <p>Sending SOS...</p>
+        <button class="cancel-btn" onclick="cancelSOS()">Cancel</button>
+    </div>
+</div>
+
+</div>
+
+<script src="emergency.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>

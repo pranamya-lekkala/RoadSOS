@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Settings</h2>
+
+    <h3>Emergency Contacts</h3>
+    
+    <div id="contacts"></div>
+    <button onclick="addContact()">+ Add Contact</button>
+    <button class="save-btn" onclick="saveContacts()">Save</button>
+
+    <label>
+        <input type="checkbox" id="shakeToggle"> Enable Shake Detection
+    </label>
+
+    <label>
+        <input type="checkbox" id="voiceToggle"> Enable Voice Trigger
+    </label>
+
+    <button class="save-btn" onclick="saveSettings()">Save</button>
+
+    <button onclick="goTo('index.html')">⬅ Back</button>
+
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
